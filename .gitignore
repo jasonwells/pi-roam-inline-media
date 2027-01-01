@@ -11,3 +11,5 @@ playwright-report/
 *.webm
 *.jpg
 *.png
+!docs/tiles.png
+!docs/expanded.png

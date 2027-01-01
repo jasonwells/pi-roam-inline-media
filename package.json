@@ -3,7 +3,7 @@
   "version": "0.4.1",
   "private": true,
   "type": "module",
-  "description": "Responsive image and video galleries for Pi Roam transcripts.",
+  "description": "Shows local images and playable video directly below answers using the reader's Files permissions.",
   "repository": "github:jasonwells/pi-roam-inline-media",
   "engines": {
     "node": ">=22.18.0"
@@ -20,5 +20,19 @@
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "playwright": "^1.56.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "pi-roam-plugin",
+    "gallery",
+    "media"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-roam": "^1.12.0"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-roam": {
+      "optional": true
+    }
   }
 }

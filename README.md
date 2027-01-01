@@ -1,13 +1,17 @@
-# Inline Media for Pi Roam
+# Inline Media
 
-View local images and videos inside a conversation without opening a separate file pane. An answer with several files becomes a responsive gallery; expand one item to compare it with the rest.
+View local images and videos inside a Pi Roam conversation without opening a separate file pane. An answer with several files becomes a responsive gallery; expand one item to compare it with the rest.
+
+![Six original landscape illustrations displayed in an inline gallery](docs/tiles.png)
 
 ## Install
 
-With Pi Roam running, clone this repository and install it as a local plugin source:
+Download the [v0.4.1 source archive](https://github.com/jasonwells/pi-roam-inline-media/releases/tag/v0.4.1) and extract it to a persistent folder on your Pi Roam host. In Docker, use a path inside the container. Review the plugin code before installing. With Pi Roam running, run `pi-roam plugin install "$PWD"` from the extracted folder. Keep that folder in place. To uninstall, remove the source from Plugins.
+
+Alternatively, install from a Git checkout:
 
 ```sh
-git clone https://github.com/jasonwells/pi-roam-inline-media.git
+git clone --branch v0.4.1 https://github.com/jasonwells/pi-roam-inline-media.git
 cd pi-roam-inline-media
 pi-roam plugin install "$PWD"
 ```
@@ -27,6 +31,8 @@ Watch: `previews/restored.mp4`
 - Click an image or the expand icon to open it. Videos also play directly in their tiles.
 - In expanded view, select a thumbnail, use the side arrows or arrow keys, or swipe horizontally above the playback controls. Focused video controls retain their keyboard shortcuts.
 - Press Escape or Close to return. On devices where native fullscreen is unavailable, a full-window dialog opens instead.
+
+![Expanded image with previous and next buttons and a thumbnail carousel](docs/expanded.png)
 
 ## Scope and privacy
 
@@ -48,3 +54,7 @@ npm run test:browser
 ```
 
 The browser tests use generated images and exercise desktop and touch navigation. Set `CHROMIUM_PATH` to use an existing Chromium executable. To test changes in Pi Roam, apply the edited plugin and try an answer with readable local media paths.
+
+## License
+
+[MIT](LICENSE)
