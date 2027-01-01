@@ -1,0 +1,7 @@
+{
+  "name": "local.inline-media",
+  "title": "Inline Media",
+  "version": "0.4.1",
+  "description": "Shows local images and playable video directly below answers using the reader's Files permissions.",
+  "requires": ["pi.files", "pi.sessions", "pi.transcript"]
+}
